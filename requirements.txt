@@ -1,0 +1,16 @@
+yt-dlp
+requests
+tqdm
+onnx
+onnxruntime
+onnxslim
+ultralytics
+huggingface_hub
+tqdm 
+paddlepaddle 
+matplotlib 
+seaborn
+wandb
+opencv-python 
+pyyaml
+nexa_sdk

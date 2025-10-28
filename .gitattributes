@@ -1,0 +1,2 @@
+RT_DETR/exports/*.onnx filter=lfs diff=lfs merge=lfs -text
+RT_DETR/detect/*.json filter=lfs diff=lfs merge=lfs -text

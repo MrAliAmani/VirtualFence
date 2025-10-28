@@ -1,0 +1,6 @@
+train: ../data/yolo_data/images/train
+val: ../data/yolo_data/images/val
+test: ../data/yolo_data/images/test
+
+nc: 1
+names: ['person']

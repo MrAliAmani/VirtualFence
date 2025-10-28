@@ -1,0 +1,11 @@
+# VirtualFence dataset configuration for RT-DETR
+# Update paths to match your dataset location
+
+path: d:/Projects/VirtualFence/data  # dataset root dir
+train: yolo_data/images/train  # train images (relative to 'path')
+val: yolo_data/images/val      # val images (relative to 'path')
+test: yolo_data/images/test    # test images (optional)
+
+# Classes
+names:
+  0: person

@@ -1,0 +1,14 @@
+.env
+data/*
+specs/*
+yolo11n.pt
+yolov8n.pt
+rtdetr-l.pt
+runs/*
+OmniVLM/*
+notebooks/*
+YOLO/runs/virtfence_yolov8n/weights/*
+RT_DETR/runs/virtfence_rtdetrl/weights/*
+RT_DETR/runs/virtfence_rtdetrl_v2/weights/*
+RT_DETR/exports/virtfence_rtdetrl.onnx
+task/VirtualFence.md
